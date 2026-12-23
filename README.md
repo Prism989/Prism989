@@ -1,16 +1,20 @@
-## Hi there 👋
+# Howdy, I'm Prism989
 
-<!--
-**Prism989/Prism989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I break things, then fix them. CS student.
 
-Here are some ideas to get you started:
+> Yo! I'm a full-stack engineer who enjoys fantasy books. Enjoys writing PHP. Breaking things in a test environment. 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves sketching. Will happily debate editor themes.
+
+**What are you interested in?**
+Mostly automation, performance and debugging.
+
+**What do you work with?**
+TypeScript & Node.js, Go & PostgreSQL, Elixir, Swift & iOS, Python & FastAPI, Zig.
+
+**What are you working on right now?**
+Building a bot for personal use; Exploring CLI design; Learning Elixir and Go.
+
+**What do you do?**
+I'm a CS student. Code. Coffee. Repeat. Based in Brasilia Brazil.
